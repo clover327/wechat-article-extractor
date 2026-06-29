@@ -1,0 +1,16 @@
+{
+  "name": "wechat-article-extractor-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent skill for searching and downloading WeChat Official Account articles as Markdown.",
+  "scripts": {
+    "smoke": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "dayjs": "^1.11.19",
+    "lodash.unescape": "^4.0.1",
+    "qs": "^6.15.0",
+    "request-promise": "^4.2.6"
+  }
+}
